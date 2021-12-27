@@ -242,7 +242,7 @@ Will return a `200` with
 }
 ```
 
-#### Get user by email `GET /user/:id/getById`
+#### Get user by ID `GET /user/:id/getById`
 
 Example `/user/4/getById`
 Will return a `200` with
