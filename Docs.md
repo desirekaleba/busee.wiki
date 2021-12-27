@@ -310,7 +310,7 @@ Expected body model
 }
 ```
 
-Example `PUT /user/4` with
+Example `PUT /user/1` with
 
 ```json
 {
@@ -318,3 +318,20 @@ Example `PUT /user/4` with
 }
 ```
 Will return a `200` with
+```json
+{
+	"status": "success",
+	"message": "User updated.",
+	"data": {
+		"id": 1,
+		"email": "gloirekaleba@gmail.com",
+		"firstName": null,
+		"lastName": null,
+		"profileImage": null,
+		"isAdmin": true,
+		"isVerified": false,
+		"createdOn": "2021-12-27T12:02:38.437Z",
+		"updatedOn": "2021-12-27T12:03:43.000Z"
+	}
+}
+```
