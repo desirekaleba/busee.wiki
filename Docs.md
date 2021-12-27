@@ -297,6 +297,9 @@ Will return a `200` with
 ```
 
 #### Update user by ID `PUT /user/:id`
+
+This expects a token to make sure a user updates his/her own account.
+
 Expected body model
 ```js
 {
@@ -332,6 +335,30 @@ Will return a `200` with
 		"isVerified": false,
 		"createdOn": "2021-12-27T12:02:38.437Z",
 		"updatedOn": "2021-12-27T12:03:43.000Z"
+	}
+}
+```
+
+#### Delete user by ID `DELETE /user/:id`
+
+This expects a token to make sure a user deletes his/her own account.
+
+Example `DELETE /user/1`
+
+
+Will return a `200` with
+```json
+{
+	"status": "success",
+	"message": "User deleted successfully.",
+	"data": {
+		"email": "gloirekaleba@gmail.com",
+		"firstName": null,
+		"lastName": null,
+		"profileImage": null,
+		"isAdmin": true,
+		"isVerified": false,
+		"createdOn": "2021-12-27T12:02:38.437Z"
 	}
 }
 ```
