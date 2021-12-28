@@ -362,3 +362,51 @@ Will return a `200` with
 	}
 }
 ```
+
+### Currency
+#### Create currency `POST /currency`
+
+Expected body model
+```js
+{
+  name: string;
+  initials: string;
+}
+```
+
+Example
+```json
+{
+	"name": "us dollars",
+	"initials": "USD"
+}
+```
+Will return a `201` with
+```json
+{
+	"status": "success",
+	"message": "Currency created successfully.",
+	"data": {
+		"name": "us dollars",
+		"initials": "USD",
+		"id": 1
+	}
+}
+```
+
+#### Get currencies `GET /currency`
+
+Example response: `200` with
+```json
+{
+	"status": "success",
+	"message": "Found 1 currency(ies).",
+	"data": [
+		{
+			"id": 1,
+			"name": "us dollars",
+			"initials": "USD"
+		}
+	]
+}
+```
